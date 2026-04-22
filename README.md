@@ -1,11 +1,11 @@
-# 📈 Stock Market Predictor — LSTM Time-Series Forecasting
+#  Stock Market Predictor — LSTM Time-Series Forecasting
 
 A deep learning project that uses **Long Short-Term Memory (LSTM)** neural networks to forecast stock prices using historical data from **Yahoo Finance**.  
 Charts are rendered with both **Matplotlib** (static) and **Plotly** (interactive).
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 stock-predictor/
@@ -30,7 +30,7 @@ stock-predictor/
 
 ---
 
-## ⚙️ Setup
+##  Setup
 
 ```bash
 # 1. Clone the repo
@@ -47,7 +47,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🚀 Usage
+##  Usage
 
 ```bash
 # Default run — AAPL, 2018–2024, forecast 30 days
@@ -74,7 +74,7 @@ python main.py \
 
 ---
 
-## 🧠 Model Architecture
+##  Model Architecture
 
 ```
 Input  (seq_len × n_features)
@@ -94,7 +94,7 @@ Input  (seq_len × n_features)
 
 ---
 
-## 📊 Features Used
+##  Features Used
 
 | Feature     | Description                        |
 |-------------|------------------------------------|
@@ -109,7 +109,7 @@ Input  (seq_len × n_features)
 
 ---
 
-## 📉 Evaluation Metrics
+##  Evaluation Metrics
 
 | Metric | Description |
 |--------|-------------|
@@ -118,7 +118,7 @@ Input  (seq_len × n_features)
 
 ---
 
-## 🖼️ Generated Charts
+##  Generated Charts
 
 | File | Description |
 |------|-------------|
@@ -129,7 +129,7 @@ Input  (seq_len × n_features)
 
 ---
 
-## 📌 Notes
+##  Notes
 
 - **Short-term only:** LSTM predictions are most reliable for 5–15 day horizons. Uncertainty compounds over longer forecasts.
 - **Not financial advice:** This is a machine learning portfolio project. Do not use it for actual investment decisions.
@@ -137,7 +137,7 @@ Input  (seq_len × n_features)
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Python 3.10+**
 - **TensorFlow / Keras** — LSTM model
@@ -147,8 +147,3 @@ Input  (seq_len × n_features)
 - **Plotly** — interactive charts
 - **NumPy / Pandas** — data manipulation
 
----
-
-## 📄 License
-
-MIT — free to use, modify, and distribute.
